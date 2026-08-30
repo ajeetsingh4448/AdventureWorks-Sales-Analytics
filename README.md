@@ -35,6 +35,7 @@ The project follows a complete analytics workflow:
 
 ## Project Structure
 
+```text
 AdventureWorks-Sales-Analytics
 │
 ├── Excel
@@ -52,11 +53,13 @@ AdventureWorks-Sales-Analytics
 │   └── AdventureWorkbook.pdf
 │
 └── Sql
-    ├── Advanced_SQL_Queries.sql
-    ├── AdventureWorks_Data_Exploration.sql
-    ├── Customer_Analysis.sql
-    ├── Executive_Business_Insights_(KPI_Analysis).sql
-    ├── Foreign_Key_Relations.sql
-    ├── Geographic_&_Territory_Analysis.sql
-    ├── Product_Performance_Analysis.sql
-    └── Sales_Trend_Analysis.sql
+│   ├── Advanced_SQL_Queries.sql
+│   ├── AdventureWorks_Data_Exploration.sql
+│   ├── Customer_Analysis.sql
+│   ├── Executive_Business_Insights_(KPI_Analysis).sql
+│   ├── Foreign_Key_Relations.sql
+│   ├── Geographic_&_Territory_Analysis.sql
+│   ├── Product_Performance_Analysis.sql
+│   └── Sales_Trend_Analysis.sql
+│
+└── README.md
